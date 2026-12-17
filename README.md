@@ -1,4 +1,4 @@
-# Greenfield Academy — School Management System (front end)
+# Horizon International School — School Management System (front end)
 
 A complete school-management front end built with **only HTML, CSS and JavaScript** — no framework, no server, no build step. Open `index.html` by double-clicking it and everything works.
 
@@ -14,6 +14,7 @@ Students · Parents · Admissions · Classes & Sections · Subjects · Teachers 
 
 ## Features
 - Role picker login (no password — demo accounts), session remembered per browser
+- Dark-green sidebar design with grouped, role-filtered navigation
 - Searchable tables in every module
 - Add / edit / delete records with modal forms and a confirm dialog before deleting
 - Attendance marking (present / absent / late) saved per day, per person

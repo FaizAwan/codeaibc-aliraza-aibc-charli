@@ -1,65 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Greenfield Academy — School Management</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-<!-- Login / role picker -->
-<div id="login" class="login" hidden>
-  <div class="login-card">
-    <p class="login-brand">Greenfield Academy</p>
-    <h1>Sign in to the school portal</h1>
-    <p class="login-sub">Choose your role to continue. Demo accounts need no password.</p>
-    <div class="role-grid">
-      <button class="role-btn" data-role="admin"><span class="role-name">Admin</span><span class="role-desc">Full access to every module</span></button>
-      <button class="role-btn" data-role="teacher"><span class="role-name">Teacher</span><span class="role-desc">Classes, attendance, homework, marks</span></button>
-      <button class="role-btn" data-role="student"><span class="role-name">Student</span><span class="role-desc">Timetable, homework, results, fees</span></button>
-      <button class="role-btn" data-role="parent"><span class="role-name">Parent</span><span class="role-desc">Attendance, results, fee challans</span></button>
-    </div>
-  </div>
-</div>
-
-<!-- App shell -->
-<div id="app" class="app" hidden>
-  <aside id="sidebar" class="sidebar">
-    <div class="brand">
-      <span class="brand-mark" aria-hidden="true">G</span>
-      <span class="brand-name">Greenfield Academy</span>
-    </div>
-    <nav id="nav" aria-label="Modules"></nav>
-    <div class="sidebar-foot">
-      <span id="user-info"></span>
-      <button id="logout" class="btn btn-ghost btn-small">Sign out</button>
-    </div>
-  </aside>
-
-  <div class="main">
-    <header class="topbar">
-      <button id="menu-btn" class="menu-btn" aria-label="Open menu">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-      <h2 id="page-title">Dashboard</h2>
-      <div class="topbar-actions">
-        <span id="today-date"></span>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Horizon International School — School Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Login / role picker -->
+    <div id="login" class="login" hidden>
+      <div class="login-card">
+        <p class="login-brand">Horizon International School</p>
+        <h1>Sign in to the school portal</h1>
+        <p class="login-sub">Choose your role to continue. Demo accounts need no password.</p>
+        <div class="role-grid">
+          <button class="role-btn" data-role="admin">
+            <span class="role-name">Admin</span><span class="role-desc">Full access to every module</span>
+          </button>
+          <button class="role-btn" data-role="teacher">
+            <span class="role-name">Teacher</span
+            ><span class="role-desc">Classes, attendance, homework, marks</span>
+          </button>
+          <button class="role-btn" data-role="student">
+            <span class="role-name">Student</span
+            ><span class="role-desc">Timetable, homework, results, fees</span>
+          </button>
+          <button class="role-btn" data-role="parent">
+            <span class="role-name">Parent</span
+            ><span class="role-desc">Attendance, results, fee challans</span>
+          </button>
+        </div>
       </div>
-    </header>
-    <main id="content" class="content" tabindex="-1"></main>
-  </div>
-</div>
+    </div>
 
-<div id="modal-root"></div>
-<div id="toast-root" aria-live="polite"></div>
+    <!-- App shell -->
+    <div id="app" class="app" hidden>
+      <aside id="sidebar" class="sidebar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">H</span>
+          <span class="brand-name">Horizon School</span>
+        </div>
+        <nav id="nav" aria-label="Modules"></nav>
+        <div class="sidebar-foot">
+          <span id="user-info"></span>
+          <button id="logout" class="btn btn-ghost btn-small">Sign out</button>
+        </div>
+      </aside>
 
-<script src="js/data.js"></script>
-<script src="js/ui.js"></script>
-<script src="js/modules.js"></script>
-<script src="js/views.js"></script>
-<script src="js/app.js"></script>
-</body>
+      <div class="main">
+        <header class="topbar">
+          <button id="menu-btn" class="menu-btn" aria-label="Open menu">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+          <h2 id="page-title">Dashboard</h2>
+          <div class="topbar-actions">
+            <span id="today-date"></span>
+          </div>
+        </header>
+        <main id="content" class="content" tabindex="-1"></main>
+      </div>
+    </div>
+
+    <div id="modal-root"></div>
+    <div id="toast-root" aria-live="polite"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/modules.js"></script>
+    <script src="js/views.js"></script>
+    <script src="js/app.js"></script>
+  </body>
 </html>
